@@ -1,0 +1,23 @@
+{
+  "name": "fichatrabalho6",
+  "version": "1.0.0",
+  "description": "aula6 aula 6",
+  "homepage": "https://github.com/rodgit97/fichaTrabalho6#readme",
+  "bugs": {
+    "url": "https://github.com/rodgit97/fichaTrabalho6/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodgit97/fichaTrabalho6.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
