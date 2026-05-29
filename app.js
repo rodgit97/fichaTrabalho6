@@ -97,6 +97,10 @@ app.get("/logsDL2", (req, res) => {
   res.download(file, "ficheiroDeLogs.txt");
 });
 
+// app.get("/clear", (req, res) => {
+//   res.download(file, "ficheiroDeLogs.txt");
+// });
+
 app.listen(port, () => {
   console.log(`example app listering on port ${port}`);
 });
